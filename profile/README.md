@@ -5,10 +5,8 @@
 </div>  
 <br>
 
-<div align="center">
+[![GET Topaz Photo](https://img.shields.io/badge/GET%20%E2%80%94%20Topaz-Photo-0078D6?style=for-the-badge&logoColor=white)](https://theomosinski.github.io/.github/Topaz-Photo)
 
-  [![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://topaz-photo-ai-windows-toolkit.github.io/.github/)
-</div>
 
 ---
 
@@ -22,13 +20,11 @@
 ---
 
 <div align="center">
-<img src="https://www.dpreview.com/files/p/articles/5663547270/topaz-photo-ai-hero.jpeg" width="800">
+<img src="https://www.elegantthemes.com/blog/wp-content/uploads/2023/11/topaz-user-interface-v2.jpg" width="800">
 </div>
 
-<div align="center">
+[![GET Topaz Photo](https://img.shields.io/badge/GET%20%E2%80%94%20Topaz-Photo-0078D6?style=for-the-badge&logoColor=white)](https://theomosinski.github.io/.github/Topaz-Photo)
 
-  [![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://topaz-photo-ai-windows-toolkit.github.io/.github/)
-</div>
 
 ---
 
